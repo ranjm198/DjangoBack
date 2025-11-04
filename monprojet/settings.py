@@ -5,6 +5,7 @@ Django settings for monprojet project.
 from datetime import timedelta
 from pathlib import Path
 
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-jbxh5$y^l0qm4#%kkpb$c9--oie@g*sv0g#ol=3z5h7(hp(#wj'
@@ -151,3 +152,5 @@ CORS_ALLOW_METHODS = [
     'POST',
     'PUT',
 ]
+APPEND_SLASH = False
+
